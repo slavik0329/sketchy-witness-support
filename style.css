@@ -1,0 +1,17 @@
+:root{color-scheme:dark;--gold:#ffd063;--cream:#fff4d9;--mint:#78e7ca;--ink:#111c2f}
+*{box-sizing:border-box}
+body{margin:0;padding:0 22px;background:var(--ink);color:var(--cream);font:1.1rem/1.55 ui-rounded,"Avenir Next",system-ui,sans-serif}
+main{max-width:42rem;margin:3rem auto 4rem}
+header,footer{display:flex;align-items:center;gap:1rem}
+header img{border-radius:23%;width:76px;height:76px;box-shadow:0 4px #070e1c}
+header a,footer{font:bold .85rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em}
+header a{color:var(--gold);text-decoration:none}
+h1,h2{line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.25rem,8vw,3.5rem);margin:1.4rem 0 1rem;letter-spacing:-.045em}
+h2{font-size:1.3rem;color:var(--gold);margin:2rem 0 .65rem}
+p{margin:.5rem 0 1rem}
+a{color:var(--mint);text-underline-offset:3px}
+li{margin:.6rem 0}
+.action{display:inline-block;padding:.75rem 1.2rem;border-radius:14px;background:var(--mint);color:var(--ink);font-weight:800;text-decoration:none;box-shadow:0 4px #2e8e80}
+small,footer{color:#c7d3e0}
+footer{flex-wrap:wrap;justify-content:space-between;border-top:1px solid #42556e;margin-top:2.25rem;padding-top:1.5rem}
